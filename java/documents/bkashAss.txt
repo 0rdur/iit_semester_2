@@ -1,0 +1,11 @@
+readDouble
+has a prompt parameter which takes in a string like C
+and returns a double value
+
+readLine 
+same. has a prompt and takes in a string
+
+localdateandtime
+java varaible. runtime worker
+
+
